@@ -1,4 +1,4 @@
-ARG BASE_IMAGE="quay.io/aipcc/base-images/cuda12.9-torch2.15-el9.8@sha256:1766c285fd37acb5f25988167bd67e02e900df8c26ed72a211dd73ff495a3e8d"
+ARG BASE_IMAGE="quay.io/aipcc/base-images/cuda12.9-torch2.15-el9.8@sha256:ffdedbaab93fcaa6d7ace36fe974d72fb2e4d924dc6a32e5c8b8e46ef6c1fac1"
 # Space-separated list of runtime import paths
 ARG TRUSTED_RUNTIMES="mlserver_onnx.OnnxModel"
 
