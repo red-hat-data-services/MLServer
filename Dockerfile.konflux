@@ -1,4 +1,4 @@
-ARG BASE_IMAGE="quay.io/aipcc/base-images/cpu-torch2.15-el9.8@sha256:22b4388437016d2679a890955a3d4c22571be652fb34ef75ebf79ef2a6d82257"
+ARG BASE_IMAGE="quay.io/aipcc/base-images/cpu-torch2.15-el9.8@sha256:258ac77fa909684473b9e5faa986e7a28d190e60abba0a000e8f21a44485cf85"
 # Space-separated list of runtime import paths
 ARG TRUSTED_RUNTIMES="mlserver_lightgbm.LightGBMModel mlserver_onnx.OnnxModel mlserver_sklearn.SKLearnModel mlserver_xgboost.XGBoostModel"
 
